@@ -5,7 +5,7 @@ Full-stack developer and software engineering student at **42 Berlin**. I build 
 ## 🛠️ Skills
 
 - 🎨 **Front end:** TypeScript, React, Next.js, Tailwind CSS, accessibility (WCAG), internationalization
-- ⚙️ **Back end:** Node.js, Express, PostgreSQL, Drizzle ORM, REST APIs, OAuth 2.0
+- ⚙️ **Back end:** Python, Node.js, Express, PostgreSQL, Drizzle ORM, REST APIs, OAuth 2.0
 - 🖥️ **Systems:** C, C++, Unix/Linux, socket programming, multithreading
 - 🧰 **Tooling:** Git, Docker, GitHub Actions
 
